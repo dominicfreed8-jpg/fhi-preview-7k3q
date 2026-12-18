@@ -298,27 +298,28 @@ mark.fill{background:#ffd84a;color:#111;padding:0 4px;border-radius:3px}
 </style><style data-v7>
 .hero2-bg{display:none}
 .hero7{position:relative;color:#fff;background:#17211f;overflow:hidden}
-.hero7-photo{position:absolute;inset:0;background:url('assets/projects/gray-composite-white-rail-1.jpg') 62% 38%/cover no-repeat}
-.hero7-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,22,21,.86) 0%,rgba(15,22,21,.7) 38%,rgba(15,22,21,.18) 70%,rgba(15,22,21,.05) 100%)}
-.hero7-in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:56px;align-items:center;min-height:min(86vh,720px);padding-block:72px 96px}
+.hero7-photo{position:absolute;top:0;bottom:0;left:40%;right:0;background:url('assets/projects/gray-composite-white-rail-1.jpg') 50% 45%/cover no-repeat}
+.hero7-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#17211f 0%,rgba(23,33,31,.55) 14%,rgba(23,33,31,0) 34%),linear-gradient(0deg,rgba(23,33,31,.55) 0%,rgba(23,33,31,0) 30%)}
+.hero7-in{position:relative;display:grid;grid-template-columns:minmax(0,560px) 1fr;grid-template-rows:auto auto;column-gap:40px;padding-block:72px 120px}
+.hero7-copy{grid-column:1;align-self:center;padding-bottom:40px}
 .hero7-where{margin:0 0 18px;font-size:.95rem;font-weight:600;color:#e9d3a6}
-.hero7 h1{font:800 clamp(2.5rem,4.6vw,4.1rem)/1.04 'Archivo',Arial,sans-serif;letter-spacing:-.03em;margin:0 0 28px;max-width:13.5em;text-wrap:balance;text-shadow:0 2px 24px rgba(0,0,0,.35)}
-.hero7-list{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:12px;max-width:34rem}
-.hero7-list li{display:grid;grid-template-columns:24px 1fr;gap:10px;font-size:1.08rem;line-height:1.45;color:#ffffffe6}
+.hero7 h1{font:800 clamp(2.5rem,4.4vw,3.9rem)/1.04 'Archivo',Arial,sans-serif;letter-spacing:-.03em;margin:0 0 26px;text-wrap:balance}
+.hero7-list{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:11px}
+.hero7-list li{display:grid;grid-template-columns:24px 1fr;gap:10px;font-size:1.06rem;line-height:1.45;color:#ffffffe0}
 .hero7-list svg{width:22px;height:22px;color:#e6bd79;margin-top:1px}
 .hero7-list b{color:#fff}
+.hero7-fine-top{margin:0 0 6px;font-size:.92rem;color:#ffffffa8}
 .hero7-call{margin:0;font-size:1rem;color:#ffffffcc}.hero7-call a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-.hero7-form{background:#fff;color:#17211f;border-radius:6px;padding:28px 26px 22px;box-shadow:0 24px 60px rgba(0,0,0,.35);display:grid;gap:12px}
-.hero7-form h2{font:800 1.5rem/1.15 'Archivo',Arial,sans-serif;letter-spacing:-.02em;margin:0}
-.hero7-form-sub{margin:-4px 0 4px;color:#4b5551;font-size:.95rem}
-.hero7-form label{display:grid;gap:5px;font-size:.85rem;font-weight:700;color:#2b3532}
-.hero7-form input,.hero7-form select{font:inherit;font-weight:400;font-size:1rem;padding:11px 12px;border:1px solid #c9c4ba;border-radius:4px;background:#fff;color:#17211f;width:100%;min-width:0}
+.hero7-form{grid-column:1/-1;background:#fff;color:#17211f;border-radius:6px;padding:20px 22px;box-shadow:0 24px 60px rgba(0,0,0,.3);display:grid;grid-template-columns:minmax(220px,1.3fr) repeat(4,minmax(0,1fr)) auto;gap:14px;align-items:end}
+.hero7-form h2{font:800 1.3rem/1.15 'Archivo',Arial,sans-serif;letter-spacing:-.02em;margin:0 0 4px}
+.hero7-form-sub{margin:0;color:#4b5551;font-size:.88rem}
+.hero7-form label{display:grid;gap:5px;font-size:.8rem;font-weight:700;color:#2b3532;min-width:0}
+.hero7-form input,.hero7-form select{font:inherit;font-weight:400;font-size:1rem;padding:11px 12px;border:1px solid #c9c4ba;border-radius:4px;background:#fff;color:#17211f;width:100%;min-width:0;height:46px}
 .hero7-form input:focus,.hero7-form select:focus{outline:2px solid #a44f34;outline-offset:1px;border-color:#a44f34}
-.hero7-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.hero7-form .btn{width:100%;margin-top:6px;justify-content:center}
-.hero7-fine{margin:0;font-size:.8rem;color:#5c6662;text-align:center}
-@media(max-width:960px){.hero7-in{grid-template-columns:1fr;gap:32px;min-height:0;padding-block:56px 72px}.hero7-photo{background-position:70% 30%}.hero7-photo:after{background:linear-gradient(180deg,rgba(15,22,21,.55) 0%,rgba(15,22,21,.82) 55%,rgba(15,22,21,.95) 100%)}.hero7-form{max-width:520px}}
-@media(max-width:560px){.hero7 h1{font-size:2.35rem}.hero7-list li{font-size:1rem}.hero7-form{padding:22px 18px 18px}.hero7-row{grid-template-columns:1fr}}
+.hero7-form .btn{height:46px;white-space:nowrap;justify-content:center;padding-inline:22px}
+@media(max-width:1100px){.hero7-form{grid-template-columns:1fr 1fr 1fr}.hero7-form-head{grid-column:1/-1}.hero7-form .btn{grid-column:span 2}}
+@media(max-width:860px){.hero7-photo{position:relative;left:0;height:300px;background-position:50% 40%}.hero7-photo:after{background:linear-gradient(0deg,#17211f 0%,rgba(23,33,31,0) 45%)}.hero7-in{display:block;padding-block:8px 56px}.hero7-copy{padding-bottom:28px}.hero7-form{grid-template-columns:1fr 1fr;padding:18px}.hero7-form .btn{grid-column:1/-1}}
+@media(max-width:560px){.hero7 h1{font-size:2.3rem}.hero7-list li{font-size:1rem}.hero7-photo{height:240px}}
 .trust5{position:relative;z-index:2}
 .vs7{background:#f4f1ea;padding:104px 0}
 .vs7-head{max-width:760px;margin-bottom:40px}.vs7-head .title2{letter-spacing:-.03em;text-wrap:balance}.vs7-head .lead2{margin-top:14px}
@@ -386,17 +387,17 @@ mark.fill{background:#ffd84a;color:#111;padding:0 4px;border-radius:3px}
 <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Itemized price</b>: the complete deck, then each upgrade on its own line</span></li>
 <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Passes inspection or we fix it free</b>, plus a 10-year structural warranty</span></li>
 </ul>
+<p class="hero7-fine-top">Complete decks from $15,000. We don't do repairs or staining.</p>
 <p class="hero7-call">Rather talk? <a href="tel:+16362648983">(636) 264-8983</a> · call or text</p>
 </div>
 <form class="hero7-form" action="/contact#proposal-form" onsubmit="event.preventDefault();location.href='/contact#proposal-form'">
-<h2>Get your free 3D deck design</h2>
-<p class="hero7-form-sub">A real person replies <mark class="fill">the same business day</mark>.</p>
+<div class="hero7-form-head"><h2>Get your free 3D deck design</h2>
+<p class="hero7-form-sub">A real person replies <mark class="fill">the same business day</mark>.</p></div>
 <label>Name<input type="text" name="name" autocomplete="name" required></label>
 <label>Phone<input type="tel" name="phone" autocomplete="tel" required></label>
-<div class="hero7-row"><label>ZIP code<input type="text" name="zip" inputmode="numeric" autocomplete="postal-code" required></label>
-<label>Project<select name="type"><option>New deck</option><option>Replace my deck</option><option>Not sure yet</option></select></label></div>
-<button class="btn btn-primary btn-lg" type="submit">Book my free design visit</button>
-<p class="hero7-fine">Complete decks from $15,000. No repairs or staining.</p>
+<label>ZIP code<input type="text" name="zip" inputmode="numeric" autocomplete="postal-code" required></label>
+<label>Project<select name="type"><option>New deck</option><option>Replace my deck</option><option>Not sure yet</option></select></label>
+<button class="btn btn-primary btn-lg" type="submit">Book my free visit</button>
 </form>
 </div>
 </section>
